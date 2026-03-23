@@ -1,0 +1,13 @@
+<suite name="AutomationSuite" parallel="tests" thread-count="1">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="SearchTest">
+        <classes>
+            <class name="com.testPackage.FirstSetupTest"/>
+        </classes>
+    </test>
+
+</suite>
